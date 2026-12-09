@@ -8,13 +8,13 @@ incomplete = {}
 
 for i in range(len(data)):
     if data[i]["completed"] == False:
-        incomplete = {
+        incomplete[data[i]["id"]] = {
             "userId": data[i]["userId"],
             "id": data[i]["id"],
             "title": data[i]["title"],
             "completed": data[i]["completed"]
         }
-    
+
 print(incomplete)
 
 # normalized_data = pd.json_normalize(data)
